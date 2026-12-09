@@ -10,7 +10,7 @@ const manifest = {
   name: "__MSG_extension_name__",
   short_name: "__MSG_extension_short_name__",
   description: "__MSG_extension_description__",
-  version: "1.0.2",
+  version: "1.0.2.1",
   default_locale: "en",
   icons:
     browser === "firefox"
@@ -28,7 +28,8 @@ const manifest = {
     ? {
       browser_specific_settings: {
         gecko: {
-          id: "zenqr@zenloading",
+          // Vlastní ID upravené kopie, aby ji šlo podepsat na AMO jako neveřejný doplněk
+          id: "{7a9fddc5-226e-4780-b695-03111077df31}",
           strict_min_version: "126.0",
           // ZenQR makes no network requests and collects no personal data.
           // Required by AMO for all new extension listings since 2025-11-03.
